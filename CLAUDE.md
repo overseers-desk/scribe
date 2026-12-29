@@ -1,6 +1,6 @@
 # Scribe — working notes for Claude
 
-The invariants live in [`INVARIANTS.md`](INVARIANTS.md): the no-config promise and the config resolution order. A change that breaks one is a design change, the owner's to make.
+The invariants live in [`INVARIANTS.md`](INVARIANTS.md). A change that breaks one is a design change, the owner's to make.
 
 @INVARIANTS.md
 
